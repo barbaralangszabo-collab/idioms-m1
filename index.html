@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Englishkola - Idioms & Metaphors Masterclass</title>
+    <title>Idioms & Metaphors Masterclass</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap');
@@ -620,6 +620,9 @@
         .fb-err { background: #FCE8E6; color: var(--error); }
         .fb-hint { background: #FCE8E6; color: var(--primary-700); font-family: var(--font-serif); font-style: italic; }
         .badge { display: inline-block; padding: 4px 12px; border-radius: 9999px; font-size: 14px; font-weight: 600; text-transform: uppercase; background: var(--primary-300); color: var(--primary-700); margin-bottom: 8px; text-align: center; width: fit-content; }
+    
+        /* logo removed: the intro text uses the full width */
+        @media (min-width: 0px) { .landing-top-split-panel { grid-template-columns: 1fr !important; } }
     </style>
 </head>
 <body>
@@ -628,7 +631,6 @@
         <div class="landing-card-hero">
             
             <div class="landing-top-split-panel">
-                <img src="branding.png" alt="Englishkola Logo" class="landing-logo-large" onerror="this.style.display='none'" />
                 <div>
                     <h1 class="landing-title-main">Ready to discover how native speakers really talk?</h1>
                     <p class="landing-p-intro">
@@ -670,7 +672,6 @@
     <div id="main-app-content" class="hidden-layout-state">
         <div class="brand-header-horizontal container">
             <div class="header-left-pane">
-                <img src="branding.png" alt="Englishkola Logo" class="brand-logo-main" onerror="this.style.display='none'" />
                 <div class="app-intro-frame">
                     <h1 class="masterclass-title">Idioms and Metaphors Masterclass</h1>
                     <p style="margin:0; font-size:16px; font-weight:400; color:inherit;">
@@ -1189,5 +1190,7 @@
             document.getElementById('progress-percentage-label').textContent = `${progressRatioValue}%`;
         }
     </script>
+<footer class="poc-credit">Idioms &amp; Metaphors Masterclass · Developed by Barbara Láng-Szabó · English teacher &amp; digital learning content developer</footer>
+<style>.poc-credit{display:block;clear:both;position:relative;z-index:5;box-sizing:border-box;width:fit-content;max-width:min(960px,94vw);margin:28px auto 18px;padding:10px 18px;text-align:center;font:600 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24403c;background:rgba(255,255,255,.92);border:1px solid rgba(36,64,60,.12);border-radius:14px;letter-spacing:0;text-transform:none}</style>
 </body>
 </html>
